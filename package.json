@@ -19,5 +19,10 @@
     "node-fetch": "^2.3.0",
     "request": "^2.88.2",
     "socket.io": "^2.3.0"
+  },
+  "overrides": {
+    "request": {
+      "form-data": "^2.5.4"
+    }
   }
 }
